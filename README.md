@@ -11,7 +11,10 @@
   [![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)](https://www.rust-lang.org/)
   [![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)](https://www.php.net/)
   [![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)](https://docs.microsoft.com/en-us/dotnet/csharp/)
-  [![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)](https://www.terraform.io/)
+  <br>
+  [![Discord](https://img.shields.io/badge/Discord-Join%20Us-7289DA?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/example)
+  [![Twitter](https://img.shields.io/badge/Twitter-Follow%20Us-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/example)
+  [![License](https://img.shields.io/badge/License-MIT-green.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
 </div>
 
 <hr>
@@ -24,15 +27,14 @@ Tek bir dile bağlı kalmak yerine; her işin uzmanı olan programlama dilini ku
 
 ---
 
-## ✨ Özellikler (Features)
+## 🎯 Temel Yetenekler (Core Capabilities)
 
-- **🛒 Checkout Simülasyonu:** Gerçekçi sepet deneyimi ve bilinçli hata (504 Gateway Timeout) fırlatma mekanizması.
-- **📊 Gerçek Zamanlı AI Dashboard:** Hataların saniyeler içinde LLM (Yapay Zeka) tarafından yorumlanıp admin paneline yansıması.
-- **🌍 Çok Dilli (Polyglot) Mikroservisler:** 7 farklı dilin mükemmel uyumu.
-- **☁️ Infrastructure as Code (IaC):** Tüm sistemin Terraform (HCL) ile AWS üzerine tek tıkla kurulabilmesi.
-- **👥 İkili Raporlama Sistemi:**
-  - *Yazılım Ekibi İçin:* Kod seviyesinde hata analizi ve mimari çözüm (Örn: Circuit Breaker ekleyin).
-  - *Pazarlama Ekibi İçin:* Müşteri kayıp maliyeti ve telafi önerisi (Örn: %5 indirim maili atın).
+Highlight.io gibi modern gözlemlenebilirlik (observability) araçlarından ilham alınarak tasarlanmıştır:
+
+- 🎥 **Oturum Tekrarı (Session Replay):** Rust WebAssembly ile tarayıcıdaki DOM mutasyonlarını saniyeler içinde sıkıştırır ve kaydeder.
+- 🚨 **Hata İzleme (Error Monitoring):** Java tabanlı banka API'lerindeki 504 Gateway Timeout gibi kritik hataları anında yakalar.
+- 🧠 **Yapay Zeka Destekli Log Analizi:** Python (LangChain & FastAPI) ile logları okur, hatanın kök nedenini (root cause) bulur ve yazılımcıya "Şurayı düzelt" der.
+- 📈 **Pazarlama Kurtarma Sistemi:** Hata yüzünden sepeti terk eden müşterilerin maliyetini hesaplar ve otomatik %5 indirim maili / SMS kurgusu oluşturur.
 
 ---
 
@@ -53,13 +55,12 @@ Proje, `services/` klasörü altında işlevlerine göre ayrılmış mikroservis
 
 ---
 
-## 🚀 Kurulum ve Çalıştırma (Installation)
+## 🚀 Hızlı Başlangıç (Quick Start with Docker)
 
-Sistemin temel Gateway ve Frontend kısmını çalıştırmak için aşağıdaki adımları izleyebilirsiniz. Diğer mikroservisler (Java, Go, Rust vb.) konsept (skeleton) olarak tasarlanmış olup kendi ortamlarında (veya Docker ile) çalıştırılabilir.
+Sistemi tek tek kurmak yerine **Docker** ile saniyeler içinde tüm mimariyi (7 dili birden) ayağa kaldırabilirsiniz.
 
 ### Gereksinimler
-- Node.js (v18 veya üzeri)
-- npm veya yarn
+- [Docker](https://www.docker.com/get-started) ve Docker Compose yüklü olmalıdır.
 
 ### Adımlar
 
@@ -69,30 +70,33 @@ Sistemin temel Gateway ve Frontend kısmını çalıştırmak için aşağıdaki
    cd REPO_ADINIZ
    ```
 
-2. **Bağımlılıkları Yükleyin**
+2. **Konteynerleri Başlatın**
+   Tüm mikroservisleri (Go, Python, Java, PHP, C#) derleyip başlatmak için:
    ```bash
-   npm install
+   docker-compose up --build
    ```
 
-3. **Geliştirme Sunucusunu Başlatın**
-   ```bash
-   npm run dev
-   ```
+3. **Gözlemleyin**
+   Sistem ayağa kalktıktan sonra farklı portlarda (Örn: Go 3000, Python 8000, PHP 8081, C# 5000) mikroservisleriniz çalışmaya başlayacaktır.
 
-4. Tarayıcınızda `http://localhost:8080` adresine gidin. Müşteri simülasyonunu test edin!
+*(Sadece React/Node.js kısmını yerel olarak test etmek isterseniz `npm install` ve `npm run dev` kullanabilirsiniz.)*
 
 ---
 
-## 🤝 Katkıda Bulunma (Contributing)
+## 🤝 Topluluk ve Katkıda Bulunma (Community & Contributing)
+
+Projeyi geliştirmek için harika fikirleriniz mi var? Sizi aramızda görmekten mutluluk duyarız!
 
 1. Bu depoyu (repository) forklayın.
 2. Kendi özellik dalınızı (feature branch) oluşturun: `git checkout -b feature/YeniOzellik`
-3. Değişikliklerinizi commit edin: `git commit -m 'Harika bir özellik eklendi'`
+3. Değişikliklerinizi commit edin: `git commit -m 'feat: Harika bir özellik eklendi'`
 4. Dalınıza push yapın: `git push origin feature/YeniOzellik`
 5. Bir Pull Request oluşturun.
+
+💬 Sorularınız için **Discord** kanalımıza katılabilir veya **GitHub Issues** üzerinden bize ulaşabilirsiniz.
 
 ---
 
 ## 📜 Lisans (License)
 
-Bu proje MIT Lisansı ile lisanslanmıştır. Daha fazla bilgi için `LICENSE` dosyasına bakabilirsiniz.
+Bu proje [MIT Lisansı](LICENSE) ile lisanslanmıştır. Açık kaynaktır ve özgürce kullanılabilir.
