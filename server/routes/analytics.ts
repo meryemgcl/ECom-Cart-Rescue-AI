@@ -44,6 +44,14 @@ export const handleDropoffEvent = (req: Request, res: Response) => {
     // Save to our in-memory database
     analyticsLogs.push(analysisReport);
     
+    // --- ADDON: Discord / Slack Webhook Notifier ---
+    // Simulate sending an HTTP POST to a webhook endpoint
+    if (analysisReport.aiAnalysis.severity === "CRITICAL") {
+      console.log(`[WEBHOOK ADDON] 🚀 ALERT SENT TO #dev-alerts: ${analysisReport.aiAnalysis.developer_report.technical_details}`);
+      console.log(`[WEBHOOK ADDON] 💰 ALERT SENT TO #marketing-actions: ${analysisReport.aiAnalysis.marketing_report.customer_recovery_action}`);
+    }
+    // -----------------------------------------------
+    
     // Keep only latest 50 logs
     if (analyticsLogs.length > 50) {
       analyticsLogs.shift();
