@@ -1,0 +1,9 @@
+{
+    "name": "ecommerce/legacy-catalog",
+    "description": "Legacy PHP Catalog and Cart service (Simulating Magento/WooCommerce)",
+    "type": "project",
+    "require": {
+        "php": "^8.1",
+        "guzzlehttp/guzzle": "^7.5"
+    }
+}
