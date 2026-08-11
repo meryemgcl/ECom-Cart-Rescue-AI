@@ -1,0 +1,33 @@
+version: '3.8'
+
+services:
+  log-ingestion-go:
+    build: ./services/log-ingestion-go
+    ports:
+      - "3000:3000"
+    restart: unless-stopped
+
+  ai-analyzer-python:
+    build: ./services/ai-analyzer-python
+    ports:
+      - "8000:8000"
+    restart: unless-stopped
+
+  payment-gateway-java:
+    build: ./services/payment-gateway-java
+    restart: unless-stopped
+
+  catalog-php:
+    build: ./services/catalog-php
+    ports:
+      - "8081:80"
+    restart: unless-stopped
+
+  inventory-csharp:
+    build: ./services/inventory-csharp
+    ports:
+      - "5000:5000"
+    restart: unless-stopped
+
+  # Placeholder for frontend / api-gateway which runs via npm currently
+  # In a full deployment, we'd add nodejs dockerfile for them as well.
